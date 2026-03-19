@@ -1,0 +1,50 @@
+[
+    {
+        "case_id": "1",
+        "activity": "o_1_1",
+        "timestamp:start": 3.0,
+        "timestamp:end": 5.0,
+        "cost": 1,
+        "resource": "Machine_1"
+    },
+    {
+        "case_id": "1",
+        "activity": "o_1_2",
+        "timestamp:start": 5.0,
+        "timestamp:end": 9.0,
+        "cost": 1,
+        "resource": "Machine_2"
+    },
+    {
+        "case_id": "1",
+        "activity": "o_1_3",
+        "timestamp:start": 0.0,
+        "timestamp:end": 3.0,
+        "cost": 1,
+        "resource": "Machine_3"
+    },
+    {
+        "case_id": "1",
+        "activity": "o_2_1",
+        "timestamp:start": 6.0,
+        "timestamp:end": 11.0,
+        "cost": 1,
+        "resource": "Machine_1"
+    },
+    {
+        "case_id": "1",
+        "activity": "o_2_2",
+        "timestamp:start": 0.0,
+        "timestamp:end": 2.0,
+        "cost": 1,
+        "resource": "Machine_2"
+    },
+    {
+        "case_id": "1",
+        "activity": "o_2_3",
+        "timestamp:start": 3.0,
+        "timestamp:end": 6.0,
+        "cost": 1,
+        "resource": "Machine_3"
+    }
+]

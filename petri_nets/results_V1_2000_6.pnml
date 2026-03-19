@@ -1,0 +1,272 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<pnml>
+  <net id="imdf_net_1761557083.683256" type="http://www.pnml.org/version-2009/grammar/pnmlcoremodel">
+    <name>
+      <text>imdf_net_1761557083.683256</text>
+    </name>
+    <page id="n0">
+      <place id="source">
+        <name>
+          <text>source</text>
+        </name>
+        <initialMarking>
+          <text>1</text>
+        </initialMarking>
+      </place>
+      <place id="p_3">
+        <name>
+          <text>p_3</text>
+        </name>
+      </place>
+      <place id="p_4">
+        <name>
+          <text>p_4</text>
+        </name>
+      </place>
+      <place id="p_5">
+        <name>
+          <text>p_5</text>
+        </name>
+      </place>
+      <place id="p_6">
+        <name>
+          <text>p_6</text>
+        </name>
+      </place>
+      <place id="p_8">
+        <name>
+          <text>p_8</text>
+        </name>
+      </place>
+      <place id="p_9">
+        <name>
+          <text>p_9</text>
+        </name>
+      </place>
+      <place id="p_12">
+        <name>
+          <text>p_12</text>
+        </name>
+      </place>
+      <place id="p_15">
+        <name>
+          <text>p_15</text>
+        </name>
+      </place>
+      <place id="sink">
+        <name>
+          <text>sink</text>
+        </name>
+      </place>
+      <place id="p_10">
+        <name>
+          <text>p_10</text>
+        </name>
+      </place>
+      <place id="p_11">
+        <name>
+          <text>p_11</text>
+        </name>
+      </place>
+      <place id="p_14">
+        <name>
+          <text>p_14</text>
+        </name>
+      </place>
+      <place id="p_16">
+        <name>
+          <text>p_16</text>
+        </name>
+      </place>
+      <transition id="skip_2">
+        <name>
+          <text>skip_2</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="dc71665d-d3ec-4622-a311-0f69756ee791"/>
+      </transition>
+      <transition id="init_loop_3">
+        <name>
+          <text>init_loop_3</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="bccad509-4cd5-44ab-81a2-dcb1bad58371"/>
+      </transition>
+      <transition id="be5223d0-2de7-43dc-8476-3d6e708ac0de">
+        <name>
+          <text>OP3-1</text>
+        </name>
+      </transition>
+      <transition id="918737c2-1e0d-4c95-b90d-cc90b2a096b0">
+        <name>
+          <text>OP1-4</text>
+        </name>
+      </transition>
+      <transition id="6cf19197-de01-4dc8-a055-f295a041f6ae">
+        <name>
+          <text>OP4-4</text>
+        </name>
+      </transition>
+      <transition id="32133166-58f1-408a-a8ac-3e30f745a1eb">
+        <name>
+          <text>OP4-3</text>
+        </name>
+      </transition>
+      <transition id="skip_7">
+        <name>
+          <text>skip_7</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="74091402-56bc-4904-9a92-24058828608c"/>
+      </transition>
+      <transition id="skip_10">
+        <name>
+          <text>skip_10</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="856a523f-f90c-4c54-aa60-a28266254701"/>
+      </transition>
+      <transition id="skip_16">
+        <name>
+          <text>skip_16</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="04ba06b3-72e8-4d73-adf5-be263b9d1e57"/>
+      </transition>
+      <transition id="628f2ede-5c8b-4473-a2e3-3e2b07de91d9">
+        <name>
+          <text>OP2-1</text>
+        </name>
+      </transition>
+      <transition id="skip_1">
+        <name>
+          <text>skip_1</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="a6680987-2bc4-427c-9447-7d67f2e44cd7"/>
+      </transition>
+      <transition id="skip_5">
+        <name>
+          <text>skip_5</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="04222f7e-1fb5-4a95-955a-3f64dcb6f129"/>
+      </transition>
+      <transition id="skip_6">
+        <name>
+          <text>skip_6</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="1f241483-599c-4e96-af54-fa034acf8f81"/>
+      </transition>
+      <transition id="skip_15">
+        <name>
+          <text>skip_15</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="e1b7927a-99d3-4061-87c2-ca79cf9fd82a"/>
+      </transition>
+      <transition id="fc363757-b37d-4c97-97ce-1c15889765af">
+        <name>
+          <text>OP1-3</text>
+        </name>
+      </transition>
+      <transition id="6903aae7-7e29-4300-9919-db9466f7cc77">
+        <name>
+          <text>OP4-1</text>
+        </name>
+      </transition>
+      <transition id="init_loop_8">
+        <name>
+          <text>init_loop_8</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="3d3c2c4c-96dc-4d82-aae9-1edf82c94e1b"/>
+      </transition>
+      <transition id="d2145496-a4ac-4732-850f-fdc72db6ac86">
+        <name>
+          <text>OP1-2</text>
+        </name>
+      </transition>
+      <transition id="ef089503-1e50-4b90-b972-3921d465222d">
+        <name>
+          <text>OP4-2</text>
+        </name>
+      </transition>
+      <transition id="skip_11">
+        <name>
+          <text>skip_11</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="93821d1f-8868-4a4b-b55d-d12f1f194059"/>
+      </transition>
+      <transition id="eb372426-befc-45c5-b66d-422a1bb23671">
+        <name>
+          <text>OP1-1</text>
+        </name>
+      </transition>
+      <transition id="skip_17">
+        <name>
+          <text>skip_17</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="46b04a0a-2482-45c4-8354-783ebafc9d04"/>
+      </transition>
+      <transition id="skip_12">
+        <name>
+          <text>skip_12</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="324a14fb-bf6a-4c86-9c02-e1ec804435cc"/>
+      </transition>
+      <transition id="init_loop_13">
+        <name>
+          <text>init_loop_13</text>
+        </name>
+        <toolspecific tool="ProM" version="6.4" activity="$invisible$" localNodeID="8ddfbf50-18f1-431e-af4f-9fda8119f2a0"/>
+      </transition>
+      <arc id="133463166372352" source="be5223d0-2de7-43dc-8476-3d6e708ac0de" target="p_8"/>
+      <arc id="133463166382720" source="init_loop_8" target="p_11"/>
+      <arc id="133463166373504" source="skip_11" target="p_10"/>
+      <arc id="133463166379648" source="fc363757-b37d-4c97-97ce-1c15889765af" target="p_9"/>
+      <arc id="133463166376576" source="p_9" target="628f2ede-5c8b-4473-a2e3-3e2b07de91d9"/>
+      <arc id="133463166379408" source="source" target="6903aae7-7e29-4300-9919-db9466f7cc77"/>
+      <arc id="133463166372880" source="p_4" target="skip_2"/>
+      <arc id="133463166375184" source="init_loop_3" target="p_5"/>
+      <arc id="133463166377104" source="p_11" target="d2145496-a4ac-4732-850f-fdc72db6ac86"/>
+      <arc id="133463166376336" source="skip_10" target="p_11"/>
+      <arc id="133463166374800" source="p_15" target="eb372426-befc-45c5-b66d-422a1bb23671"/>
+      <arc id="133463166376720" source="p_16" target="skip_16"/>
+      <arc id="133463166383248" source="skip_17" target="p_9"/>
+      <arc id="133463166385168" source="p_14" target="fc363757-b37d-4c97-97ce-1c15889765af"/>
+      <arc id="133463166373408" source="skip_2" target="p_3"/>
+      <arc id="133463166371488" source="p_5" target="ef089503-1e50-4b90-b972-3921d465222d"/>
+      <arc id="133463166376480" source="p_3" target="be5223d0-2de7-43dc-8476-3d6e708ac0de"/>
+      <arc id="133463166379936" source="p_8" target="skip_7"/>
+      <arc id="133463166375712" source="skip_7" target="p_10"/>
+      <arc id="133463166385696" source="p_12" target="skip_10"/>
+      <arc id="133463166384544" source="eb372426-befc-45c5-b66d-422a1bb23671" target="p_16"/>
+      <arc id="133463166371104" source="skip_15" target="p_15"/>
+      <arc id="133463166375856" source="skip_6" target="p_3"/>
+      <arc id="133463166373936" source="6cf19197-de01-4dc8-a055-f295a041f6ae" target="p_3"/>
+      <arc id="133463166382000" source="source" target="skip_1"/>
+      <arc id="133463166376240" source="p_8" target="init_loop_8"/>
+      <arc id="133463166383920" source="p_14" target="skip_17"/>
+      <arc id="133463166377536" source="6903aae7-7e29-4300-9919-db9466f7cc77" target="p_4"/>
+      <arc id="133463166385600" source="p_10" target="skip_12"/>
+      <arc id="133463166369856" source="skip_16" target="p_14"/>
+      <arc id="133463166372928" source="628f2ede-5c8b-4473-a2e3-3e2b07de91d9" target="sink"/>
+      <arc id="133463166379216" source="p_6" target="skip_6"/>
+      <arc id="133463166374992" source="skip_1" target="p_4"/>
+      <arc id="133463166381136" source="p_6" target="skip_5"/>
+      <arc id="133463166376144" source="p_8" target="918737c2-1e0d-4c95-b90d-cc90b2a096b0"/>
+      <arc id="133463166371152" source="918737c2-1e0d-4c95-b90d-cc90b2a096b0" target="p_9"/>
+      <arc id="133463166380752" source="skip_12" target="p_14"/>
+      <arc id="133463166375376" source="skip_5" target="p_5"/>
+      <arc id="133463166385888" source="ef089503-1e50-4b90-b972-3921d465222d" target="p_6"/>
+      <arc id="133463166375136" source="source" target="32133166-58f1-408a-a8ac-3e30f745a1eb"/>
+      <arc id="133463166377824" source="32133166-58f1-408a-a8ac-3e30f745a1eb" target="p_3"/>
+      <arc id="133463166378976" source="p_12" target="skip_11"/>
+      <arc id="133463166376288" source="init_loop_13" target="p_15"/>
+      <arc id="133463166370912" source="p_16" target="skip_15"/>
+      <arc id="133463166371440" source="source" target="6cf19197-de01-4dc8-a055-f295a041f6ae"/>
+      <arc id="133463166376816" source="p_4" target="init_loop_3"/>
+      <arc id="133463166384880" source="d2145496-a4ac-4732-850f-fdc72db6ac86" target="p_12"/>
+      <arc id="133463166375664" source="p_10" target="init_loop_13"/>
+    </page>
+    <finalmarkings>
+      <marking>
+        <place idref="sink">
+          <text>1</text>
+        </place>
+      </marking>
+    </finalmarkings>
+  </net>
+</pnml>
